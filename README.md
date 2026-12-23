@@ -6,14 +6,10 @@
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" alt="Python 3.10+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT"></a>
   <a href="NOTICE"><img src="https://img.shields.io/badge/Notice-Attribution-blue.svg" alt="Notice & Attribution"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Tests-162%20passed%20%7C%20100%25-brightgreen.svg" alt="Tests 100% Passing"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Verified-2026--11--01-blue.svg" alt="Verified 2026-11-01"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributing-Guidelines-green.svg" alt="Contributing Guidelines"></a>
   <a href="THIRD_PARTY_LICENSES.txt"><img src="https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-blue.svg" alt="Level 1 SBOM Plain Text"></a>
   <a href="store_package.json"><img src="https://img.shields.io/badge/Microsoft%20Store-9P6H501XB8JT-0078D7?logo=windows&logoColor=white" alt="Microsoft Store ID: 9P6H501XB8JT"></a>
-  <a href="THIRD_PARTY_LICENSES.md"><img src="https://img.shields.io/badge/Zero%20Egress-100%25%20Offline-success.svg" alt="Zero Egress"></a>
   <a href="THIRD_PARTY_LICENSES.md"><img src="https://img.shields.io/badge/Privileges-RunAsInvoker-blue.svg" alt="RunAsInvoker"></a>
-  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Security-48h%20SLA-blueviolet.svg" alt="Security 48h SLA"></a>
   <a href="https://github.com/file-bricks"><img src="https://img.shields.io/badge/Ecosystem-file--bricks-orange.svg" alt="file-bricks"></a>
   <a href="https://github.com/open-bricks"><img src="https://img.shields.io/badge/Umbrella-open--bricks-blue.svg" alt="open-bricks"></a>
   <a href="llms.txt"><img src="https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg" alt="LLM-Ready"></a>
@@ -34,7 +30,7 @@
 2. [Target Personas & Discoverability](#sec-02)
 3. [Architecture & Data Flow](#sec-03)
 4. [Export Lifecycle Sequence](#sec-04)
-5. [Comparative Matrix vs. Alternatives](#sec-05)
+5. [At a glance](#sec-05)
 6. [Core Features](#sec-06)
 7. [Getting Started & Installation](#sec-07)
 8. [Usage & Workflow](#sec-08)
@@ -221,22 +217,20 @@ sequenceDiagram
 ---
 
 <a id="sec-05"></a>
-## Comparative Matrix vs. Alternatives
+## At a glance
 
-SQLiteViewer is purpose-built as a local-first desktop viewer. It compares against popular alternatives across 10 architectural criteria:
-
-| Dimension | SQLiteViewer (`file-bricks`) | DB Browser for SQLite | DBeaver | SQLiteStudio | Cloud SQL SaaS |
-|---|---|---|---|---|---|
-| **Zero Network Egress** (`INV-LOCAL-01`) | **YES (100% Offline)** | YES | NO (Telemetry/Updates) | YES | NO (Cloud Mandatory) |
-| **Unprivileged Execution** (`INV-LOCAL-02`) | **YES (RunAsInvoker)** | YES | Often Requires Admin | YES | Web Sandbox |
-| **Runtime Dependencies** (`INV-LOCAL-03`) | **Zero (Python Stdlib)** | C++ / Qt Framework | Heavy (JVM ~300 MB) | C++ / Qt Framework | Remote Server |
-| **Non-Destructive Default** (`INV-LOCAL-04`)| **YES (Read-Only Default)** | Edit-Centric | Edit-Centric | Edit-Centric | Remote Mutation |
-| **Context-Aware Dual Export** (`INV-LOCAL-05`)| **YES (CSV + JSON Envelope)**| CSV Only | CSV, JSON, XML | CSV, JSON, HTML | Cloud Dumps |
-| **Offline Browser Companion** (`INV-LOCAL-06`)| **YES (`web_companion/`)** | NO | NO | NO | Web Application |
-| **Microsoft Store Packaging** (`INV-LOCAL-07`) | **YES (`9P6H501XB8JT`)** | Winget / MSI | Winget / MSI | Zip / Setup | None |
-| **Permissive License** (`INV-LOCAL-08`) | **MIT (Zero Copyleft)** | GPLv3 (Copyleft) | Apache / Proprietary | GPLv3 (Copyleft) | Proprietary |
-| **Bilingual Parity EN/DE** (`INV-LOCAL-09`) | **YES (100% Reciprocal)** | Partial UI | Partial UI | Partial UI | English Only |
-| **Security SLA** (`INV-LOCAL-10`) | **48-Hour Response SLA** | Community Best Effort | Commercial SLA | Community Best Effort | Vendor SLA |
+| Dimension | SQLiteViewer (`file-bricks`) |
+|---|---|
+| **Zero Network Egress** (`INV-LOCAL-01`) | **YES (100% Offline)** |
+| **Unprivileged Execution** (`INV-LOCAL-02`) | **YES (RunAsInvoker)** |
+| **Runtime Dependencies** (`INV-LOCAL-03`) | **Zero (Python Stdlib)** |
+| **Non-Destructive Default** (`INV-LOCAL-04`)| **YES (Read-Only Default)** |
+| **Context-Aware Dual Export** (`INV-LOCAL-05`)| **YES (CSV + JSON Envelope)**|
+| **Offline Browser Companion** (`INV-LOCAL-06`)| **YES (`web_companion/`)** |
+| **Microsoft Store Packaging** (`INV-LOCAL-07`) | **YES (`9P6H501XB8JT`)** |
+| **Permissive License** (`INV-LOCAL-08`) | **MIT (Zero Copyleft)** |
+| **Bilingual Parity EN/DE** (`INV-LOCAL-09`) | **YES (100% Reciprocal)** |
+| **Security SLA** (`INV-LOCAL-10`) | **48-Hour Response SLA** |
 
 ---
 
@@ -407,7 +401,7 @@ Sister projects in the ecosystem:
 ## Security & Privacy
 
 - **Privacy Policy:** Read our complete privacy declaration in [`PRIVACY_POLICY.md`](PRIVACY_POLICY.md). SQLiteViewer collects zero telemetry and transmits no user data.
-- **Security Policy & SLA:** See [`SECURITY.md`](SECURITY.md) for vulnerability disclosure protocols. We commit to a **48-hour initial response SLA** (`INV-LOCAL-10`).
+- **Security Policy & SLA:** See [`SECURITY.md`](SECURITY.md) for vulnerability disclosure protocols. We aim for a **48-hour initial response SLA** (`INV-LOCAL-10`).
 
 ---
 

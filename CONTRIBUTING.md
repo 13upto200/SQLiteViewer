@@ -16,7 +16,7 @@ Jeder Beitrag muss zwingend den 10 System-Invarianten der `file-bricks` / `open-
 - **`INV-LOCAL-07` (Microsoft Store Paketierung):** Kompatibilität zum Windows Store Manifest (`9P6H501XB8JT`).
 - **`INV-LOCAL-08` (100% Permissive Open Source):** Reine MIT-Lizenz ohne Copyleft-Klauseln auf Nutzerdaten oder DDL.
 - **`INV-LOCAL-09` (Zweisprachige Parität EN/DE):** Vollständige wechselseitige Dokumentations- und Lokalisierungsparität.
-- **`INV-LOCAL-10` (Sicherheits- & Schwachstellen-SLA):** Verbindliche 48-Stunden-Erstprüfungszusage für Sicherheitsmeldungen.
+- **`INV-LOCAL-10` (Sicherheits- & Schwachstellen-SLA):** Angestrebte 48-Stunden-Erstprüfungsfrist für Sicherheitsmeldungen.
 
 ### Kanonische Entwicklungsumgebung (Plan D)
 
@@ -47,7 +47,7 @@ Dieses Projekt ist eine unentgeltliche Open-Source-Schenkung im Sinne der §§ 5
 
 ### Sicherheitskontakt (48h SLA)
 
-Sicherheitsrelevante Schwachstellen bitte vertraulich an `support@lukasgeiger.com` oder via GitHub Security Advisories melden.
+Sicherheitsrelevante Schwachstellen bitte vertraulich an `kontakt@lukas-geiger-ai.de` oder via GitHub Security Advisories melden.
 
 ---
 
@@ -98,4 +98,4 @@ This project is an unpaid open-source donation. Liability is strictly limited to
 
 ### Security Disclosures (48h SLA)
 
-Please report security vulnerabilities confidentially to `support@lukasgeiger.com` or via GitHub Security Advisories.
+Please report security vulnerabilities confidentially to `kontakt@lukas-geiger-ai.de` or via GitHub Security Advisories.
