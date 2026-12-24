@@ -115,7 +115,7 @@ INV-LOCAL-06: Offline Browser Companion (Standalone web_companion/ local inspect
 INV-LOCAL-07: Standard Store Packaging (Windows Store ID 9P6H501XB8JT manifest parity)
 INV-LOCAL-08: 100% Permissive Open Source (MIT License, zero copyleft contagion)
 INV-LOCAL-09: Bilingual Parity EN/DE (Reciprocal documentation & UI localization)
-INV-LOCAL-10: Security SLA (Documented 48-hour response SLA: support@lukasgeiger.com)
+INV-LOCAL-10: Security SLA (Documented 48-hour response SLA: kontakt@lukas-geiger-ai.de)
 
 Statutory Disclaimer: Haftungsprivileg nach § 521 BGB Gefälligkeitsrecht.
 Canonical Source of Truth: C:\_Local_DEV\repos\SQLiteViewer (Plan D).

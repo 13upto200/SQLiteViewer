@@ -14,7 +14,7 @@ authors = [
   { name = "file-bricks" }
 ]
 maintainers = [
-  { name = "Lukas Geiger", email = "support@lukasgeiger.com" }
+  { name = "Lukas Geiger", email = "kontakt@lukas-geiger-ai.de" }
 ]
 keywords = [
   "sqlite",

@@ -6,14 +6,10 @@
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" alt="Python 3.10+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-green.svg" alt="Licencia: MIT"></a>
   <a href="NOTICE"><img src="https://img.shields.io/badge/Aviso-Atribuci%C3%B3n-blue.svg" alt="Aviso y Atribución"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Pruebas-162%20pasadas%20%7C%20100%25-brightgreen.svg" alt="Pruebas 100% pasadas"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Verificado-2026--11--01-blue.svg" alt="Verificado 2026-11-01"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Gu%C3%ADa%20de%20Contribuci%C3%B3n-Guidelines-green.svg" alt="Guía de Contribución"></a>
   <a href="THIRD_PARTY_LICENSES.txt"><img src="https://img.shields.io/badge/Level%201%20SBOM-Texto%20Plano-blue.svg" alt="Level 1 SBOM Texto Plano"></a>
   <a href="store_package.json"><img src="https://img.shields.io/badge/Microsoft%20Store-9P6H501XB8JT-0078D7?logo=windows&logoColor=white" alt="Microsoft Store ID: 9P6H501XB8JT"></a>
-  <a href="THIRD_PARTY_LICENSES.md"><img src="https://img.shields.io/badge/Zero%20Egress-100%25%20Offline-success.svg" alt="Zero Egress"></a>
   <a href="THIRD_PARTY_LICENSES.md"><img src="https://img.shields.io/badge/Privilegios-RunAsInvoker-blue.svg" alt="RunAsInvoker"></a>
-  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Seguridad-SLA%2048h-blueviolet.svg" alt="Seguridad SLA 48h"></a>
   <a href="https://github.com/file-bricks"><img src="https://img.shields.io/badge/Ecosistema-file--bricks-orange.svg" alt="file-bricks"></a>
   <a href="https://github.com/open-bricks"><img src="https://img.shields.io/badge/Paraguas-open--bricks-blue.svg" alt="open-bricks"></a>
   <a href="llms.txt"><img src="https://img.shields.io/badge/Listo%20para%20LLM-llms.txt-blue.svg" alt="Listo para LLM"></a>
@@ -36,7 +32,7 @@
 - [Arquitectura y Flujo de Datos](#sec-03)
 - [Topología Arquitectónica Visual de Cuatro Vistas](#sec-04)
 - [Ciclo de Vida de Exportación](#sec-05)
-- [Matriz Comparativa frente a Alternativas](#sec-06)
+- [Características de un vistazo](#sec-06)
 - [Características Principales](#sec-07)
 - [Primeros Pasos e Instalación](#sec-08)
 - [Uso y Flujo de Trabajo](#sec-09)
@@ -205,20 +201,20 @@ sequenceDiagram
 ---
 
 <a id="sec-06"></a>
-## Matriz Comparativa frente a Alternativas
+## Características de un vistazo
 
-| Dimensión | SQLiteViewer | DB Browser for SQLite | DBeaver | SQLiteStudio |
-|---|---|---|---|---|
-| **Huella de Instalación** | **~25 MB (EXE) / Código Ligero** | ~50 MB (C++/Qt) | ~150 MB (Java/Eclipse) | ~40 MB (Qt) |
-| **Tiempo de Inicio** | **< 1 segundo** | 2–3 segundos | 5–10 segundos | 2–3 segundos |
-| **Dependencias Externas** | **Cero (Stdlib + Tkinter)** | Qt6, bibliotecas C++ | Java JRE/JDK | Qt, bibliotecas C++ |
-| **Nivel de Privilegios** | **`RunAsInvoker` (Estándar)** | Usuario estándar | Usuario estándar | Usuario estándar |
-| **Salida de Red (Egress)** | **Cero (100% Sin Red)** | Comprobación de actualizaciones | Comprobación / Extensiones | Comprobación de actualizaciones |
-| **Compañero Web Offline** | **Integrado (`web_companion/`)** | Ninguno | Ninguno | Ninguno |
-| **Formato de Exportación** | **CSV + JSON Envelope v1** | CSV, SQL, XML | CSV, JSON, XML, SQL | CSV, SQL, HTML |
-| **Microsoft Store** | **Paquete Oficial (`9P6H501XB8JT`)** | No oficial / Portable | Tienda disponible | No oficial / Directo |
-| **Soporte Táctil y Pantalla**| **Totalmente accesible** | Clásico de escritorio | Clásico de escritorio | Clásico de escritorio |
-| **Licencia de Código Abierto**| **Licencia MIT Permisiva** | GPL-3.0 (Copyleft) | Apache-2.0 / Comercial | GPL-3.0 (Copyleft) |
+| Dimensión | SQLiteViewer |
+|---|---|
+| **Huella de Instalación** | **~25 MB (EXE) / Código Ligero** |
+| **Tiempo de Inicio** | **< 1 segundo** |
+| **Dependencias Externas** | **Cero (Stdlib + Tkinter)** |
+| **Nivel de Privilegios** | **`RunAsInvoker` (Estándar)** |
+| **Salida de Red (Egress)** | **Cero (100% Sin Red)** |
+| **Compañero Web Offline** | **Integrado (`web_companion/`)** |
+| **Formato de Exportación** | **CSV + JSON Envelope v1** |
+| **Microsoft Store** | **Paquete Oficial (`9P6H501XB8JT`)** |
+| **Soporte Táctil y Pantalla**| **Totalmente accesible** |
+| **Licencia de Código Abierto**| **Licencia MIT Permisiva** |
 
 ---
 
@@ -328,7 +324,7 @@ SQLiteViewer se rige por diez invariantes estrictos del sistema (`INV-LOCAL-01` 
 7. **`INV-LOCAL-07` Paridad con Microsoft Store:** La compilación desde el código fuente y el paquete de la Store conservan idénticas funciones esenciales.
 8. **`INV-LOCAL-08` Licencia Permisiva sin Copyleft:** Publicado 100% bajo licencia MIT sin contagio restrictivo de licencias.
 9. **`INV-LOCAL-09` Paridad Multilingüe:** Documentación e interfaz de usuario completas y recíprocas en los idiomas admitidos (Estándar Tier-2: DE, EN, ES, ZH, JA, RU).
-10. **`INV-LOCAL-10` SLA de Seguridad de 48 Horas:** Compromiso formal de respuesta a informes de seguridad en un plazo máximo de 48 horas.
+10. **`INV-LOCAL-10` SLA de Seguridad de 48 Horas:** Objetivo de responder a informes de seguridad dentro de 48 horas.
 
 ---
 

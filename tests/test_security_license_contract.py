@@ -135,17 +135,13 @@ def test_security_policy_bilingual_and_contacts() -> None:
     assert "## Deutsch" in content
 
     # SLAs
-    assert "48-Hour Acknowledgment SLA" in content or "48-Stunden-Eingangsbestätigung" in content
-    assert "5-Business-Day Triage SLA" in content or "5-Werktage-Triage-Zusage" in content
+    assert "Acknowledgment goal" in content and "Ziel für die Eingangsbestätigung" in content
 
     # Private Vulnerability Reporting URL
     assert "https://github.com/file-bricks/SQLiteViewer/security/advisories/new" in content
 
     # Verified security contacts
-    assert "security@open-bricks.org" in content
-    assert "security@ellmos.ai" in content
-    assert "support@lukasgeiger.com" in content
-    assert "lukas@open-bricks.org" in content
+    assert "kontakt@lukas-geiger-ai.de" in content
 
 
 def test_repo_hygiene_and_gitignore_rules() -> None:

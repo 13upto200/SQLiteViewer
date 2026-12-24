@@ -1,5 +1,9 @@
 # Security Policy / Sicherheitsrichtlinie
 
+> **Response times:** This is a small open-source project. All response times named in this repository are goals, not commitments.
+>
+> **Antwortzeiten:** Dies ist ein kleines Open-Source-Projekt. Alle in diesem Repository genannten Antwortzeiten sind Ziele, keine Zusagen.
+
 ## English
 
 ### Reporting a Vulnerability
@@ -18,16 +22,13 @@ If you find a security vulnerability, please report it responsibly:
 
 ### Security Response SLAs
 
-- **48-Hour Acknowledgment SLA:** Initial receipt acknowledgment within 48 hours.
+- **Acknowledgment goal:** Initial receipt acknowledgment within 48 hours.
 - **5-Business-Day Triage SLA:** Preliminary impact and triage assessment within 5 business days.
 
 ### Verified Security Contacts
 
 If GitHub Private Vulnerability Reporting is unavailable, contact verified maintainers directly:
-- `security@open-bricks.org`
-- `security@ellmos.ai`
-- `support@lukasgeiger.com`
-- `lukas@open-bricks.org`
+- `kontakt@lukas-geiger-ai.de`
 
 ### Scope
 
@@ -57,16 +58,13 @@ Bitte melden Sie Sicherheitslücken verantwortungsvoll:
 
 ### Reaktionszeiten & SLAs
 
-- **48-Stunden-Eingangsbestätigung:** Erste Eingangsbestätigung innerhalb von 48 Stunden.
-- **5-Werktage-Triage-Zusage:** Erste Schwachstellenbewertung und Priorisierung innerhalb von 5 Werktagen.
+- **Ziel für die Eingangsbestätigung:** Erste Rückmeldung innerhalb von 48 Stunden.
+- **5-Werktage-Triage-Zielfrist:** Erste Schwachstellenbewertung und Priorisierung innerhalb von 5 Werktagen.
 
 ### Verifizierte Sicherheitskontakte
 
 Falls GitHub Private Vulnerability Reporting nicht erreichbar ist:
-- `security@open-bricks.org`
-- `security@ellmos.ai`
-- `support@lukasgeiger.com`
-- `lukas@open-bricks.org`
+- `kontakt@lukas-geiger-ai.de`
 
 ### Geltungsbereich
 

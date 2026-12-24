@@ -6,14 +6,10 @@
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white" alt="Python 3.10+"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lizenz-MIT-green.svg" alt="Lizenz: MIT"></a>
   <a href="NOTICE"><img src="https://img.shields.io/badge/Hinweis-Attribution-blue.svg" alt="Hinweis & Attribution"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Tests-162%20bestanden%20%7C%20100%25-brightgreen.svg" alt="Tests 100% Bestanden"></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Gepr%C3%BCft-2026--11--01-blue.svg" alt="Geprüft 2026-11-01"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Beitragsrichtlinie-Guidelines-green.svg" alt="Beitragsrichtlinie"></a>
   <a href="THIRD_PARTY_LICENSES.txt"><img src="https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-blue.svg" alt="Level 1 SBOM Plain Text"></a>
   <a href="store_package.json"><img src="https://img.shields.io/badge/Microsoft%20Store-9P6H501XB8JT-0078D7?logo=windows&logoColor=white" alt="Microsoft Store ID: 9P6H501XB8JT"></a>
-  <a href="THIRD_PARTY_LICENSES.md"><img src="https://img.shields.io/badge/Zero%20Egress-100%25%20Offline-success.svg" alt="Zero Egress"></a>
   <a href="THIRD_PARTY_LICENSES.md"><img src="https://img.shields.io/badge/Privilegien-RunAsInvoker-blue.svg" alt="RunAsInvoker"></a>
-  <a href="SECURITY.md"><img src="https://img.shields.io/badge/Sicherheit-48h%20SLA-blueviolet.svg" alt="Sicherheit 48h SLA"></a>
   <a href="https://github.com/file-bricks"><img src="https://img.shields.io/badge/%C3%96kosystem-file--bricks-orange.svg" alt="file-bricks"></a>
   <a href="https://github.com/open-bricks"><img src="https://img.shields.io/badge/Dach-open--bricks-blue.svg" alt="open-bricks"></a>
   <a href="llms.txt"><img src="https://img.shields.io/badge/LLM--Bereit-llms.txt-blue.svg" alt="LLM-Bereit"></a>
@@ -34,7 +30,7 @@
 2. [Zielgruppen & Auffindbarkeit](#sec-02)
 3. [Architektur & Datenfluss](#sec-03)
 4. [Export-Lebenszyklus](#sec-04)
-5. [Vergleichsmatrix gegenüber Alternativen](#sec-05)
+5. [Eigenschaften im Überblick](#sec-05)
 6. [Kernfunktionen](#sec-06)
 7. [Schnellstart & Installation](#sec-07)
 8. [Nutzung & Arbeitsablauf](#sec-08)
@@ -221,22 +217,20 @@ sequenceDiagram
 ---
 
 <a id="sec-05"></a>
-## Vergleichsmatrix gegenüber Alternativen
+## Eigenschaften im Überblick
 
-SQLiteViewer wurde als fokussiertes, lokales Desktop-Werkzeug konzipiert. Die Gegenüberstellung mit bekannten Alternativen über 10 Kriterien verdeutlicht die Positionierung:
-
-| Kriterium | SQLiteViewer (`file-bricks`) | DB Browser for SQLite | DBeaver | SQLiteStudio | Cloud SQL SaaS |
-|---|---|---|---|---|---|
-| **Zero Network Egress** (`INV-LOCAL-01`) | **JA (100% Offline)** | JA | NEIN (Telemetrie/Updates) | JA | NEIN (Cloud-Zwang) |
-| **Unprivilegierte Ausführung** (`INV-LOCAL-02`) | **JA (RunAsInvoker)** | JA | Oft Admin-Rechte nötig | JA | Browser-Sandbox |
-| **Laufzeit-Abhängigkeiten** (`INV-LOCAL-03`) | **Null (Python Standard)** | C++ / Qt-Bibliotheken | Schwer (JVM ~300 MB) | C++ / Qt-Bibliotheken | Server-Infrastruktur |
-| **Nicht-destruktiver Standard** (`INV-LOCAL-04`)| **JA (Read-Only Default)** | Schreib-/Editierfokus | Schreib-/Editierfokus | Schreib-/Editierfokus | Direkte Mutation |
-| **Kontextsensitiver Export** (`INV-LOCAL-05`)| **JA (CSV + JSON-Envelope)**| Nur CSV | CSV, JSON, XML | CSV, JSON, HTML | Cloud-Datenexport |
-| **Offline Browser-Companion** (`INV-LOCAL-06`)| **JA (`web_companion/`)** | NEIN | NEIN | NEIN | Reine Web-App |
-| **Microsoft Store Paketierung** (`INV-LOCAL-07`) | **JA (`9P6H501XB8JT`)** | Winget / MSI | Winget / MSI | Zip / Setup | Keine Desktop-App |
-| **Permissive Lizenz** (`INV-LOCAL-08`) | **MIT (Zero Copyleft)** | GPLv3 (Copyleft) | Apache / Kommerziell | GPLv3 (Copyleft) | Proprietär |
-| **Zweisprachige Parität EN/DE** (`INV-LOCAL-09`) | **JA (100% Wechselseitig)**| Teilweise UI | Teilweise UI | Teilweise UI | Nur Englisch |
-| **Sicherheits-SLA** (`INV-LOCAL-10`) | **48h Reaktions-SLA** | Community Best Effort | Kommerzielles SLA | Community Best Effort | Anbieter-SLA |
+| Kriterium | SQLiteViewer (`file-bricks`) |
+|---|---|
+| **Zero Network Egress** (`INV-LOCAL-01`) | **JA (100% Offline)** |
+| **Unprivilegierte Ausführung** (`INV-LOCAL-02`) | **JA (RunAsInvoker)** |
+| **Laufzeit-Abhängigkeiten** (`INV-LOCAL-03`) | **Null (Python Standard)** |
+| **Nicht-destruktiver Standard** (`INV-LOCAL-04`)| **JA (Read-Only Default)** |
+| **Kontextsensitiver Export** (`INV-LOCAL-05`)| **JA (CSV + JSON-Envelope)**|
+| **Offline Browser-Companion** (`INV-LOCAL-06`)| **JA (`web_companion/`)** |
+| **Microsoft Store Paketierung** (`INV-LOCAL-07`) | **JA (`9P6H501XB8JT`)** |
+| **Permissive Lizenz** (`INV-LOCAL-08`) | **MIT (Zero Copyleft)** |
+| **Zweisprachige Parität EN/DE** (`INV-LOCAL-09`) | **JA (100% Wechselseitig)**|
+| **Sicherheits-SLA** (`INV-LOCAL-10`) | **48h Reaktions-SLA** |
 
 ---
 
@@ -407,7 +401,7 @@ Verwandte Werkzeuge im Verbund:
 ## Sicherheit & Datenschutz
 
 - **Datenschutzerklärung:** Alle Details in [`PRIVACY_POLICY.md`](PRIVACY_POLICY.md). SQLiteViewer erfasst keine Benutzerdaten und sendet keine Telemetrie.
-- **Sicherheitsrichtlinie & SLA:** Meldeverfahren für Schwachstellen sind in [`SECURITY.md`](SECURITY.md) beschrieben. Wir garantieren eine **Reaktionszeit von maximal 48 Stunden** (`INV-LOCAL-10`).
+- **Sicherheitsrichtlinie & SLA:** Meldeverfahren für Schwachstellen sind in [`SECURITY.md`](SECURITY.md) beschrieben. Unser Ziel ist eine **Reaktionszeit von maximal 48 Stunden** (`INV-LOCAL-10`).
 
 ---
 
