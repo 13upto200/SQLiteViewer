@@ -324,7 +324,7 @@ SQLiteViewer se rige por diez invariantes estrictos del sistema (`INV-LOCAL-01` 
 7. **`INV-LOCAL-07` Paridad con Microsoft Store:** La compilación desde el código fuente y el paquete de la Store conservan idénticas funciones esenciales.
 8. **`INV-LOCAL-08` Licencia Permisiva sin Copyleft:** Publicado 100% bajo licencia MIT sin contagio restrictivo de licencias.
 9. **`INV-LOCAL-09` Paridad Multilingüe:** Documentación e interfaz de usuario completas y recíprocas en los idiomas admitidos (Estándar Tier-2: DE, EN, ES, ZH, JA, RU).
-10. **`INV-LOCAL-10` SLA de Seguridad de 48 Horas:** Compromiso formal de respuesta a informes de seguridad en un plazo máximo de 48 horas.
+10. **`INV-LOCAL-10` SLA de Seguridad de 48 Horas:** Objetivo de responder a informes de seguridad dentro de 48 horas.
 
 ---
 

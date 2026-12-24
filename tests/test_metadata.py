@@ -90,14 +90,6 @@ def test_target_personas_present():
             assert persona_id in content, f"{persona_id} missing in {doc_name}"
 
 
-def test_comparative_matrix_present():
-    """Verify the 10-dimension comparative matrix covers key competitors."""
-    competitors = []
-    for doc_name in ("README.md", "README_de.md", "README_es.md"):
-        content = (REPO_ROOT / doc_name).read_text(encoding="utf-8")
-        for competitor in competitors:
-            assert competitor in content, f"Competitor '{competitor}' missing in comparative matrix of {doc_name}"
-
 
 def test_third_party_licenses_audit():
     """Verify THIRD_PARTY_LICENSES.md audit file exists and is complete."""
