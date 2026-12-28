@@ -416,8 +416,8 @@ pytest -ra -v
 ```
 
 Enthaltene Testmodule:
-- `tests/test_sql_execution.py`: Sichere Abfrageausführung, Fehlerbehandlung und Datentypen.
-- `tests/test_translations.py`: Vollständige Schlüsselparität zwischen deutscher und englischer Übersetzung.
+- `tests/test_execute_sql.py`: SQL-Ausführung, Suche und Sortierung, Exportzustand und tabellensicherer CSV-Export.
+- `tests/test_i18n_translations_complete.py`: Vollständige, nicht leere Übersetzungen in allen sechs unterstützten Sprachen.
 - `tests/test_cli_db_argument.py`: Pfadvalidierung und CLI-Parameterprüfung.
 - `tests/test_store_screenshots.py`: Asset-Generierung für die Windows-Store-Präsenz.
 - `tests/test_metadata.py`: Vertragstests für Banner-Schutz (`HOOK-BANNER-ASSET-01`), Mermaid-Syntax, zweisprachige Parität, Zielgruppen und Vergleichsmatrix.
