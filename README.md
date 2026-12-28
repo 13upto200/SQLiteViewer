@@ -416,8 +416,8 @@ pytest -ra -v
 ```
 
 Test coverage includes:
-- `tests/test_sql_execution.py`: Safe query execution, error trapping, and data types.
-- `tests/test_translations.py`: Complete key parity across English and German locales.
+- `tests/test_execute_sql.py`: Safe query execution, error trapping, and data types.
+- `tests/test_i18n_translations_complete.py`: Complete key parity across English and German locales.
 - `tests/test_cli_db_argument.py`: Filepath validation and CLI parameter handling.
 - `tests/test_store_screenshots.py`: High-resolution asset generation and Store guidelines.
 - `tests/test_metadata.py`: Automated contract verification for banner safety (`HOOK-BANNER-ASSET-01`), Mermaid diagram syntax, 16-point bilingual parity, target personas, and comparative matrix consistency.
