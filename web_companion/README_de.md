@@ -41,7 +41,7 @@ Anschließend im lokalen Browser öffnen:
 2. `?demo=1` oder eine echte `sqliteviewer-export-v1.json` laden.
 3. **Android (Chrome):** „Zum Startbildschirm hinzufügen" und Standalone-Start prüfen.
 4. **iOS (Safari):** „Zum Home-Bildschirm" prüfen (`sqliteviewer-companion-180.png`, Safe-Area-Insets).
-5. Offline erneut öffnen und Shell, Sprachumschaltung, Filter sowie Metadaten gegen den Service Worker (`sw.js`, `sqliteviewer-companion-v6`) validieren.
+5. Offline erneut öffnen und Shell, Sprachumschaltung, Filter sowie Metadaten gegen den Service Worker (`sw.js`, `sqliteviewer-companion-v7`) validieren.
 
 ## Bewusste Systemgrenzen
 
