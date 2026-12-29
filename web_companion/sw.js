@@ -1,7 +1,7 @@
 const CACHE_NAME = "sqliteviewer-companion-v6";
 // Inhalts-Hash aller OFFLINE_ASSETS-Dateien inkl. Manifest und Icons (web_companion/tests/sw_asset_hash.test.mjs prueft ihn):
 // aendert sich eine davon, CACHE_NAME erhoehen, sonst behalten installierte PWAs den alten Code.
-const ASSET_HASH = 'c559303ebbb1'; // eslint-disable-line no-unused-vars
+const ASSET_HASH = '6f9000c28788'; // eslint-disable-line no-unused-vars
 const OFFLINE_ASSETS = [
   "./",
   "./index.html",
