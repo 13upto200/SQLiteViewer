@@ -41,7 +41,7 @@ Open in a local browser:
 2. Load `?demo=1` or an exported `sqliteviewer-export-v1.json` file.
 3. **Android (Chrome):** Verify *Add to Home screen* installation and standalone launch.
 4. **iOS (Safari):** Verify *Add to Home Screen* (`sqliteviewer-companion-180.png` icon, notch safe-area insets).
-5. Switch the device offline and reopen to verify Service Worker (`sw.js`, `sqliteviewer-companion-v5`) offline shell recovery.
+5. Switch the device offline and reopen to verify Service Worker (`sw.js`, `sqliteviewer-companion-v6`) offline shell recovery.
 
 ## Intentional Scope Boundaries
 
